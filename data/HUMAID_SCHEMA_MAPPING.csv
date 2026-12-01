@@ -1,0 +1,12 @@
+source_field,normalized_field,handling,verification_notes
+tweet_id,report_id,Copy as text if present otherwise leave missing,HF dataset viewer shows this field; card Data Fields section omits it so confirm against acquired source JSON
+tweet_text,report_text,Copy source text exactly,Documented by HF dataset card and viewer
+timestamp,timestamp,Unavailable in documented source fields; leave missing,Do not infer timestamps from tweet IDs
+location,location,Unavailable in documented source fields; leave missing,Do not infer from event name
+platform,platform,Unavailable as a per-record field; leave missing,Dataset is described as Twitter data but no platform column is documented
+class_label,source_class_label,Preserve unchanged as an extra evaluation-only field; never map to hazard_category or clustering features,Humanitarian class is not an ocean-hazard category
+hazard_category,hazard_category,Unavailable; leave missing,Do not translate humanitarian labels or event names to hazard labels
+verified_event_id,verified_event_id,Unavailable; leave missing,Do not invent event identifiers
+QCRI/HumAID-events@<commit>,source_dataset,Set from pinned source repository and commit provenance,Acquisition manifest records exact revision
+source_url,source_url,Unavailable per report; leave missing,Do not construct a report URL
+language,language,No per-record language field documented; leave missing,Dataset-level English description is not copied into individual rows

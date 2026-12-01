@@ -1,0 +1,97 @@
+{
+  "split_protocol_caveat": "565/121/121 are in-distribution (row-stratified) reference splits — NOT event- or group-isolated generalization splits",
+  "row_count": 807,
+  "seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "rare_label_policy": "Labels too small to appear in both holdout splits are retained in train only.",
+  "train_only_rare_labels": [
+    "Cannot determine"
+  ],
+  "split_counts": {
+    "train": 565,
+    "validation": 121,
+    "test": 121
+  },
+  "distributions": {
+    "human_reviewer_label": {
+      "Cannot determine": 1,
+      "Confirmed ocean/coastal hazard": 680,
+      "Irrelevant": 111,
+      "Possibly relevant": 15
+    },
+    "human_hazard_category": {
+      "Coastal flooding": 12,
+      "Extreme waves/high surf": 27,
+      "Other ocean/coastal hazard": 6,
+      "Storm surge": 67,
+      "Tsunami": 576
+    },
+    "event_context": {
+      "Actual occurrence": 231,
+      "General discussion": 108,
+      "Historical reference": 3,
+      "Prediction": 57,
+      "Unclear": 10,
+      "Warning": 398
+    },
+    "source_file": {
+      "earthquake-bohol-2013.ndjson": 12,
+      "earthquake-california-2013.ndjson": 5,
+      "earthquake-chile-2013.ndjson": 468,
+      "earthquake-costarica-2012.ndjson": 67,
+      "earthquake-guatemala-2012.ndjson": 7,
+      "earthquake-mexico-2017.ndjson": 4,
+      "earthquake-nepal-2018.ndjson": 1,
+      "earthquake-pakistan-2013.ndjson": 62,
+      "flood-alberta-2013.ndjson": 5,
+      "flood-colorado-2013.ndjson": 12,
+      "flood-india-2014.ndjson": 5,
+      "flood-philipinnes-2012.ndjson": 1,
+      "flood-queensland-2013.ndjson": 8,
+      "hurricane-hagupit-2014.ndjson": 23,
+      "hurricane-harvey-2017.ndjson": 4,
+      "hurricane-irma-2017.ndjson": 15,
+      "hurricane-maria-2017.ndjson": 36,
+      "hurricane-pam-2015.ndjson": 3,
+      "hurricane-sandy-2012.ndjson": 60,
+      "hurricane-yolanda-2013.ndjson": 4,
+      "other-singapore-haze-2013.ndjson": 1,
+      "tornado-joplin-2011.ndjson": 1,
+      "tornado-oklahoma-2013.ndjson": 1,
+      "transportation-la-train-crash-2013.ndjson": 2
+    }
+  },
+  "split_label_distributions": {
+    "train": {
+      "Cannot determine": 1,
+      "Confirmed ocean/coastal hazard": 476,
+      "Irrelevant": 78,
+      "Possibly relevant": 10
+    },
+    "validation": {
+      "Confirmed ocean/coastal hazard": 102,
+      "Irrelevant": 16,
+      "Possibly relevant": 3
+    },
+    "test": {
+      "Confirmed ocean/coastal hazard": 102,
+      "Irrelevant": 17,
+      "Possibly relevant": 2
+    }
+  },
+  "validation": {
+    "unique_source_keys": 807,
+    "human_reviewed_rows": 807,
+    "pending_rows": 0,
+    "pilot_remaining_overlap": 0,
+    "split_sizes_match_targets": {
+      "train": true,
+      "validation": true,
+      "test": true
+    }
+  }
+}

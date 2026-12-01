@@ -1,0 +1,667 @@
+{
+  "track": "B",
+  "seed": 42,
+  "group_isolated_groupkfold": {
+    "target_mode": "binary",
+    "n_splits": 5,
+    "group_count": 25,
+    "folds": [
+      {
+        "fold": 1,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-california-2013",
+          "earthquake-costarica-2012",
+          "earthquake-guatemala-2012",
+          "earthquake-mexico-2017",
+          "earthquake-nepal-2018",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-colorado-2013",
+          "flood-india-2014",
+          "flood-philipinnes-2012",
+          "flood-queensland-2013",
+          "hurricane-hagupit-2014",
+          "hurricane-harvey-2017",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-pam-2015",
+          "hurricane-sandy-2012",
+          "hurricane-yolanda-2013",
+          "other-singapore-haze-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "transportation-la-train-crash-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-chile-2013"
+        ],
+        "train_sample_count": 339,
+        "validation_sample_count": 468,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 232,
+          "Irrelevant": 99,
+          "Possibly relevant": 7
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 448,
+          "Irrelevant": 12,
+          "Possibly relevant": 8
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.8952991452991453,
+          "macro_f1": 0.6266058780428234
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.8824786324786325,
+          "macro_f1": 0.5808841488235773
+        }
+      },
+      {
+        "fold": 2,
+        "train_group_ids": [
+          "earthquake-california-2013",
+          "earthquake-chile-2013",
+          "earthquake-guatemala-2012",
+          "earthquake-mexico-2017",
+          "earthquake-nepal-2018",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-colorado-2013",
+          "flood-india-2014",
+          "flood-queensland-2013",
+          "hurricane-hagupit-2014",
+          "hurricane-harvey-2017",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-pam-2015",
+          "hurricane-sandy-2012",
+          "other-singapore-haze-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-costarica-2012",
+          "flood-philipinnes-2012",
+          "hurricane-yolanda-2013",
+          "transportation-la-train-crash-2013"
+        ],
+        "train_sample_count": 722,
+        "validation_sample_count": 85,
+        "train_class_counts": {
+          "Confirmed ocean/coastal hazard": 600,
+          "Irrelevant": 107,
+          "Possibly relevant": 15
+        },
+        "validation_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 80,
+          "Irrelevant": 4
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.9647058823529412,
+          "macro_f1": 0.7765118317265556
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.9647058823529412,
+          "macro_f1": 0.7765118317265556
+        }
+      },
+      {
+        "fold": 3,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-california-2013",
+          "earthquake-chile-2013",
+          "earthquake-costarica-2012",
+          "earthquake-mexico-2017",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-india-2014",
+          "flood-philipinnes-2012",
+          "flood-queensland-2013",
+          "hurricane-hagupit-2014",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-pam-2015",
+          "hurricane-yolanda-2013",
+          "other-singapore-haze-2013",
+          "transportation-la-train-crash-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-guatemala-2012",
+          "earthquake-nepal-2018",
+          "flood-colorado-2013",
+          "hurricane-harvey-2017",
+          "hurricane-sandy-2012",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013"
+        ],
+        "train_sample_count": 722,
+        "validation_sample_count": 85,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 620,
+          "Irrelevant": 87,
+          "Possibly relevant": 14
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 60,
+          "Irrelevant": 24,
+          "Possibly relevant": 1
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.8,
+          "macro_f1": 0.6803804468038045
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.8,
+          "macro_f1": 0.6803804468038045
+        }
+      },
+      {
+        "fold": 4,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-chile-2013",
+          "earthquake-costarica-2012",
+          "earthquake-guatemala-2012",
+          "earthquake-mexico-2017",
+          "earthquake-nepal-2018",
+          "flood-colorado-2013",
+          "flood-india-2014",
+          "flood-philipinnes-2012",
+          "hurricane-hagupit-2014",
+          "hurricane-harvey-2017",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-sandy-2012",
+          "hurricane-yolanda-2013",
+          "other-singapore-haze-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "transportation-la-train-crash-2013"
+        ],
+        "validation_group_ids": [
+          "earthquake-california-2013",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-queensland-2013",
+          "hurricane-pam-2015",
+          "usgs_automated_alert"
+        ],
+        "train_sample_count": 722,
+        "validation_sample_count": 85,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 666,
+          "Irrelevant": 44,
+          "Possibly relevant": 11
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 14,
+          "Irrelevant": 67,
+          "Possibly relevant": 4
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.8,
+          "macro_f1": 0.7353964475370811
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.4823529411764706,
+          "macro_f1": 0.46995464852607705
+        }
+      },
+      {
+        "fold": 5,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-california-2013",
+          "earthquake-chile-2013",
+          "earthquake-costarica-2012",
+          "earthquake-guatemala-2012",
+          "earthquake-nepal-2018",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-colorado-2013",
+          "flood-philipinnes-2012",
+          "flood-queensland-2013",
+          "hurricane-harvey-2017",
+          "hurricane-pam-2015",
+          "hurricane-sandy-2012",
+          "hurricane-yolanda-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "transportation-la-train-crash-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-mexico-2017",
+          "flood-india-2014",
+          "hurricane-hagupit-2014",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "other-singapore-haze-2013"
+        ],
+        "train_sample_count": 723,
+        "validation_sample_count": 84,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 602,
+          "Irrelevant": 107,
+          "Possibly relevant": 13
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 78,
+          "Irrelevant": 4,
+          "Possibly relevant": 2
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.8809523809523809,
+          "macro_f1": 0.5512820512820513
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.8928571428571429,
+          "macro_f1": 0.6248138957816377
+        }
+      }
+    ],
+    "mean_scores": {
+      "logistic_regression": {
+        "accuracy": 0.8681914817208934,
+        "macro_f1": 0.674035331078463
+      },
+      "linear_svc": {
+        "accuracy": 0.8044789197730375,
+        "macro_f1": 0.6265089943323305
+      }
+    }
+  },
+  "multiclass_groupkfold": {
+    "target_mode": "multiclass",
+    "n_splits": 5,
+    "group_count": 25,
+    "folds": [
+      {
+        "fold": 1,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-california-2013",
+          "earthquake-costarica-2012",
+          "earthquake-guatemala-2012",
+          "earthquake-mexico-2017",
+          "earthquake-nepal-2018",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-colorado-2013",
+          "flood-india-2014",
+          "flood-philipinnes-2012",
+          "flood-queensland-2013",
+          "hurricane-hagupit-2014",
+          "hurricane-harvey-2017",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-pam-2015",
+          "hurricane-sandy-2012",
+          "hurricane-yolanda-2013",
+          "other-singapore-haze-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "transportation-la-train-crash-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-chile-2013"
+        ],
+        "train_sample_count": 339,
+        "validation_sample_count": 468,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 232,
+          "Irrelevant": 99,
+          "Possibly relevant": 7
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 448,
+          "Irrelevant": 12,
+          "Possibly relevant": 8
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.9188034188034188,
+          "macro_f1": 0.43280926735415104
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.9145299145299145,
+          "macro_f1": 0.3961634476415714
+        }
+      },
+      {
+        "fold": 2,
+        "train_group_ids": [
+          "earthquake-california-2013",
+          "earthquake-chile-2013",
+          "earthquake-guatemala-2012",
+          "earthquake-mexico-2017",
+          "earthquake-nepal-2018",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-colorado-2013",
+          "flood-india-2014",
+          "flood-queensland-2013",
+          "hurricane-hagupit-2014",
+          "hurricane-harvey-2017",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-pam-2015",
+          "hurricane-sandy-2012",
+          "other-singapore-haze-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-costarica-2012",
+          "flood-philipinnes-2012",
+          "hurricane-yolanda-2013",
+          "transportation-la-train-crash-2013"
+        ],
+        "train_sample_count": 722,
+        "validation_sample_count": 85,
+        "train_class_counts": {
+          "Confirmed ocean/coastal hazard": 600,
+          "Irrelevant": 107,
+          "Possibly relevant": 15
+        },
+        "validation_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 80,
+          "Irrelevant": 4
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.9647058823529412,
+          "macro_f1": 0.5494205862304021
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.9647058823529412,
+          "macro_f1": 0.5494205862304021
+        }
+      },
+      {
+        "fold": 3,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-california-2013",
+          "earthquake-chile-2013",
+          "earthquake-costarica-2012",
+          "earthquake-mexico-2017",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-india-2014",
+          "flood-philipinnes-2012",
+          "flood-queensland-2013",
+          "hurricane-hagupit-2014",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-pam-2015",
+          "hurricane-yolanda-2013",
+          "other-singapore-haze-2013",
+          "transportation-la-train-crash-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-guatemala-2012",
+          "earthquake-nepal-2018",
+          "flood-colorado-2013",
+          "hurricane-harvey-2017",
+          "hurricane-sandy-2012",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013"
+        ],
+        "train_sample_count": 722,
+        "validation_sample_count": 85,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 620,
+          "Irrelevant": 87,
+          "Possibly relevant": 14
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 60,
+          "Irrelevant": 24,
+          "Possibly relevant": 1
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.7529411764705882,
+          "macro_f1": 0.37766830870279144
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.7764705882352941,
+          "macro_f1": 0.41888733052828425
+        }
+      },
+      {
+        "fold": 4,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-chile-2013",
+          "earthquake-costarica-2012",
+          "earthquake-guatemala-2012",
+          "earthquake-mexico-2017",
+          "earthquake-nepal-2018",
+          "flood-colorado-2013",
+          "flood-india-2014",
+          "flood-philipinnes-2012",
+          "hurricane-hagupit-2014",
+          "hurricane-harvey-2017",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "hurricane-sandy-2012",
+          "hurricane-yolanda-2013",
+          "other-singapore-haze-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "transportation-la-train-crash-2013"
+        ],
+        "validation_group_ids": [
+          "earthquake-california-2013",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-queensland-2013",
+          "hurricane-pam-2015",
+          "usgs_automated_alert"
+        ],
+        "train_sample_count": 722,
+        "validation_sample_count": 85,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 666,
+          "Irrelevant": 44,
+          "Possibly relevant": 11
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 14,
+          "Irrelevant": 67,
+          "Possibly relevant": 4
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.23529411764705882,
+          "macro_f1": 0.15849822425164892
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.2,
+          "macro_f1": 0.1257936507936508
+        }
+      },
+      {
+        "fold": 5,
+        "train_group_ids": [
+          "earthquake-bohol-2013",
+          "earthquake-california-2013",
+          "earthquake-chile-2013",
+          "earthquake-costarica-2012",
+          "earthquake-guatemala-2012",
+          "earthquake-nepal-2018",
+          "earthquake-pakistan-2013",
+          "flood-alberta-2013",
+          "flood-colorado-2013",
+          "flood-philipinnes-2012",
+          "flood-queensland-2013",
+          "hurricane-harvey-2017",
+          "hurricane-pam-2015",
+          "hurricane-sandy-2012",
+          "hurricane-yolanda-2013",
+          "tornado-joplin-2011",
+          "tornado-oklahoma-2013",
+          "transportation-la-train-crash-2013",
+          "usgs_automated_alert"
+        ],
+        "validation_group_ids": [
+          "earthquake-mexico-2017",
+          "flood-india-2014",
+          "hurricane-hagupit-2014",
+          "hurricane-irma-2017",
+          "hurricane-maria-2017",
+          "other-singapore-haze-2013"
+        ],
+        "train_sample_count": 723,
+        "validation_sample_count": 84,
+        "train_class_counts": {
+          "Cannot determine": 1,
+          "Confirmed ocean/coastal hazard": 602,
+          "Irrelevant": 107,
+          "Possibly relevant": 13
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 78,
+          "Irrelevant": 4,
+          "Possibly relevant": 2
+        },
+        "disjoint": true,
+        "logistic_regression_scores": {
+          "accuracy": 0.9166666666666666,
+          "macro_f1": 0.41389637616052716
+        },
+        "linear_svc_scores": {
+          "accuracy": 0.9404761904761905,
+          "macro_f1": 0.45631469979296063
+        }
+      }
+    ],
+    "mean_scores": {
+      "logistic_regression": {
+        "accuracy": 0.7576822523881347,
+        "macro_f1": 0.38645855253990413
+      },
+      "linear_svc": {
+        "accuracy": 0.759236515118868,
+        "macro_f1": 0.3893159429973738
+      }
+    }
+  },
+  "leave_one_major_group_out": [
+    {
+      "held_out_group": "earthquake-chile-2013",
+      "train_row_count": 339,
+      "held_out_row_count": 468,
+      "held_out_class_counts": {
+        "Confirmed ocean/coastal hazard": 448,
+        "Irrelevant": 12,
+        "Possibly relevant": 8
+      },
+      "models": {
+        "logistic_regression": {
+          "accuracy": 0.8952991452991453,
+          "macro_f1": 0.6266058780428234
+        },
+        "linear_svc": {
+          "accuracy": 0.8824786324786325,
+          "macro_f1": 0.5808841488235773
+        }
+      }
+    },
+    {
+      "held_out_group": "usgs_automated_alert",
+      "train_row_count": 755,
+      "held_out_row_count": 52,
+      "held_out_class_counts": {
+        "Irrelevant": 52
+      },
+      "models": {
+        "logistic_regression": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        "linear_svc": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      }
+    }
+  ],
+  "in_distribution_reference": {
+    "benchmark": "In-Distribution Reference Benchmark",
+    "caveat": "565/121/121 are row-stratified reference splits and are NOT event- or group-isolated generalization splits.",
+    "split_sizes": {
+      "train": 565,
+      "validation": 121,
+      "test": 121
+    },
+    "models": {
+      "logistic_regression": {
+        "validation": {
+          "accuracy": 0.9504132231404959,
+          "macro_f1": 0.8919642857142858
+        },
+        "test": {
+          "accuracy": 0.9338842975206612,
+          "macro_f1": 0.8631221719457014
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 102,
+          "Irrelevant": 16,
+          "Possibly relevant": 3
+        },
+        "test_class_counts": {
+          "Confirmed ocean/coastal hazard": 102,
+          "Irrelevant": 17,
+          "Possibly relevant": 2
+        }
+      },
+      "linear_svc": {
+        "validation": {
+          "accuracy": 0.9504132231404959,
+          "macro_f1": 0.8919642857142858
+        },
+        "test": {
+          "accuracy": 0.9338842975206612,
+          "macro_f1": 0.855952380952381
+        },
+        "validation_class_counts": {
+          "Confirmed ocean/coastal hazard": 102,
+          "Irrelevant": 16,
+          "Possibly relevant": 3
+        },
+        "test_class_counts": {
+          "Confirmed ocean/coastal hazard": 102,
+          "Irrelevant": 17,
+          "Possibly relevant": 2
+        }
+      }
+    }
+  }
+}

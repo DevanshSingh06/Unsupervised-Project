@@ -1,0 +1,10 @@
+pandas>=2.0
+huggingface_hub>=0.24
+numpy
+scikit-learn
+scipy
+nltk
+matplotlib
+seaborn
+jupyter
+pytest

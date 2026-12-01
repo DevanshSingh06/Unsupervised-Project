@@ -1,0 +1,44 @@
+{
+  "project_name": "Ocean Hazard Similarity Analysis",
+  "random_seed": 42,
+  "similarity_measures": [
+    "cosine",
+    "euclidean",
+    "jaccard"
+  ],
+  "split_protocol": {
+    "existing_565_121_121": "In-distribution (row-stratified) reference splits — NOT event- or group-isolated generalization splits",
+    "track_a": "Exploratory all-corpus clustering; no held-out generalization claim",
+    "track_b": "Leakage-controlled GroupKFold and leave-one-major-group-out evaluation"
+  },
+  "leakage_group_metadata": {
+    "template_family_column": "template_family",
+    "leakage_group_id_column": "leakage_group_id",
+    "usgs_template_family": "usgs_automated_alert",
+    "costa_rica_template_family": "costa_rica_2012_warning_news",
+    "default_template_family": "standard_report"
+  },
+  "track_a": {
+    "representations": ["word_tf_idf", "char_tf_idf", "char_binary_3_5"],
+    "cluster_counts": [3, 5, 8, 12],
+    "random_seed": 42
+  },
+  "track_b": {
+    "group_column": "leakage_group_id",
+    "groupkfold_splits": 5,
+    "models": ["logistic_regression", "linear_svc"],
+    "targets": ["binary", "multiclass"],
+    "leave_one_major_group_out": [
+      "earthquake-chile-2013",
+      "usgs_automated_alert"
+    ]
+  },
+  "paths": {
+    "raw_data": "data/raw",
+    "processed_data": "data/processed",
+    "external_data": "data/external",
+    "figures": "outputs/figures",
+    "tables": "outputs/tables",
+    "reports": "outputs/reports"
+  }
+}
