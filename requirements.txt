@@ -8,3 +8,4 @@ matplotlib
 seaborn
 jupyter
 pytest
+streamlit>=1.57

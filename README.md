@@ -39,6 +39,28 @@ cross-folder USGS alerts into one audit unit and otherwise uses the source
 NDJSON stem. These columns add metadata only; they do not alter the 807 source
 texts or human annotations.
 
+## Quickstart: Run Locally or Launch Interactive Demo
+
+Use the project virtual environment on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python main.py
+python -m src.data.leakage_groups
+python -m src.models.track_a_clustering
+python -m src.models.track_b_grouped_eval
+python -m pytest -v
+python src/visualization/generate_unsupervised_figures.py
+streamlit run app.py
+```
+
+The Streamlit explorer and figure generator read the local processed
+gold-standard data and saved Track A/Track B reports. They do not download or
+alter the source corpus. The 565/121/121 splits are
+**in-distribution (row-stratified) reference splits — NOT event- or
+group-isolated generalization splits**.
+
 ## Project structure
 
 ```text
@@ -64,9 +86,10 @@ Ocean-Hazard-Similarity-Analysis/
 │   ├── features/           # Future feature components
 │   ├── preprocessing/      # Future preprocessing components
 │   ├── similarity/         # Future similarity components
-│   └── visualization/      # Future visualization components
+│   └── visualization/      # Presentation figure generation
 ├── tests/                  # Automated tests
 ├── scripts/                # Acquisition, inspection, and validation CLIs
+├── app.py                  # Local interactive Streamlit explorer
 ├── main.py                 # Project initialization entry point
 ├── requirements.txt        # Python dependencies
 └── .env.example            # Placeholder for future environment settings
